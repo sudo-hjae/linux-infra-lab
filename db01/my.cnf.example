@@ -1,0 +1,5 @@
+# /root/.my.cnf 예시 (실제 파일은 chmod 600, 저장소에 올리지 않음)
+# mysqldump 가 비밀번호를 묻지 않고 실행되도록 인증 정보를 분리
+[mysqldump]
+user=root
+password=********

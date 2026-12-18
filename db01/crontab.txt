@@ -1,0 +1,3 @@
+# root crontab (sudo crontab -l)
+# 분 시 일 월 요일  명령
+0 3 * * * /usr/local/bin/db_backup.sh

@@ -1,0 +1,4 @@
+# 리눅스 서버용 파일이므로 줄바꿈을 LF로 고정
+* text=auto eol=lf
+*.png binary
+*.jpg binary
